@@ -78,7 +78,7 @@ The dataset contains five CSV files:
 - `ecommerce_analysis.sql` – Complete SQL queries.
 - `BEGINNER_NOTES.md` – SQL learning notes.
 
-## Learning Outcome
+ Learning Outcome
 
 Through this project, I learned the basics of SQL and how to use SQL queries for data analysis.
 
